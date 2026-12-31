@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report · 私密安全报告
+    url: https://github.com/ZhangJinXTao/xplayer/security/advisories/new
+    about: Report a potential vulnerability without publishing the details.

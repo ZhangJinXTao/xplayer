@@ -1,0 +1,24 @@
+name: Feature request · 功能建议
+description: Suggest a change to Xplayer.
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do? · 使用场景
+      description: Describe the current workflow and where it gets in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior · 期望交互
+      description: Explain what should happen in a single pane, multiple panes or multiple windows, as applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and trade-offs · 替代方案与取舍
+      description: Mention relevant shortcuts, accessibility needs or performance concerns.

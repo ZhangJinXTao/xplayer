@@ -1,0 +1,28 @@
+[package]
+name = "xplayer"
+version = "0.7.0"
+edition = "2024"
+description = "A native multi-window, multi-view media player for macOS"
+license-file = "LICENSE"
+repository = "https://github.com/ZhangJinXTao/xplayer"
+readme = "README.md"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+gpui = {version = "=0.3.0", default-features = false, features = ["font-kit"]}
+gpui_platform = {version = "=0.3.0", default-features = false, features = ["font-kit", "runtime_shaders"]}
+raw-window-handle = "0.6"
+async-channel = "2"
+futures = "0.3"
+url = "2"
+
+[profile.release]
+strip = "debuginfo"
+
+[profile.dev]
+debug = 0
+
+[features]
+ui-snapshots = ["gpui_platform/test-support"]

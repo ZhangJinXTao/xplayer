@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.icns binary
+Cargo.lock linguist-generated=true
+docs/RUST_DEPENDENCIES.md linguist-generated=true
