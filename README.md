@@ -2,24 +2,40 @@
 
 # Xplayer
 
-**A macOS video player for watching several videos side by side.** Open a new window on a second display, or add a video to the current window and drag it into position. Each pane keeps its own playback position, speed and audio settings.
+**The Ultimate Media Player for macOS.**
+
+Watch a film in fullscreen, pick up a series where you left off, or step through a scene frame by frame. Xplayer brings PotPlayer-inspired controls to a native Mac interface. Built with **Rust, GPUI and libmpv**, it uses VideoToolbox for hardware decoding on Apple Silicon when supported.
 
 [简体中文](README.zh-CN.md) · [Documentation](docs/README.md) · [Build](docs/BUILDING.md) · [User guide](docs/USER_GUIDE.md) · [Contribute](CONTRIBUTING.md) · [MITNA-1.0](LICENSE)
 
 **0.7.0 · Apple Silicon · Source available**
+
 The interface is in Simplified Chinese. This repository distributes source code only. Windows and Intel Macs have not been validated.
 
-## Choose how to watch
+## Playback at a glance
 
-| To… | Use… |
+| Feature | What you can do |
 | --- | --- |
-| Put a video on a second display | **⌘N** for a separate window, or right-click a playing video and choose **复制到新窗口** |
-| Compare videos in one window | **⇧⌘N** to add panes. Select automatic, side-by-side, primary, grid or free layout |
-| Control one video | Click to select a pane. Click it again or press **Space** to pause or resume |
-| Control the whole window | **Shift + Space** to pause or resume all panes. Use the bottom speaker icon for audio |
-| Pick up where you left off | **F6** for recent items, saved playlists and episode sorting |
+| 🎬 High-quality playback | Play 4K video at 60 fps and decode 10-bit HEVC on supported hardware. Adjust color, crop, rotation and sharpening. |
+| ⚡ Hardware acceleration | Switch between hardware and software decoding. Press **Tab** to check the active decoder and dropped frames. |
+| 📁 Formats and streams | Open MP4, MKV, MOV, AVI, WebM and TS files, direct media URLs and HLS playlists. Play H.264, HEVC, VP9 and AV1 video. |
+| 🎛️ Playback controls | Customize shortcuts, adjust speed, set bookmarks and loop a selection with the left and right bracket keys. Use **D** and **F** to step backward and forward one frame. |
+| 🎧 Audio | Switch tracks, load external audio, correct sync and fine-tune a ten-band equalizer. |
+| 💬 Subtitles | Display two subtitle tracks at once. Load external subtitles and adjust timing, position, size and color. |
+| 🖥️ Immersive fullscreen | Press **Return** to enter fullscreen. Controls hide when idle. Move the pointer to reveal them or go to the right edge for the playlist. |
+| 📺 Series and playlists | Press **F6** for recent items and saved playlists. Resume playback and sort episodes by season and episode number, including Chinese numerals. |
+| ✂️ Capture and export | Save PNG screenshots, create a 4×4 contact sheet, export local clips as MP4 or GIF, and extract audio as M4A. |
+| 🔒 Local data | Play local files without an account. History and preferences stay on your Mac. Xplayer has no built-in telemetry. [Privacy details](PRIVACY.md) |
 
-In fullscreen, move the pointer to reveal controls or to the right edge for the playlist. The controls float over the video. For a source with a different aspect ratio, use **视频 → 画面尺寸 → 适应窗口** to keep every edge visible.
+## Compare videos in one window or across displays
+
+Use **⇧⌘N** to add videos to the current window. Choose automatic, side-by-side, primary, grid or free layout. Drag a pane to reorder it or snap it into place. Each pane keeps its own position, speed and audio settings.
+
+- **One pane** — Click to select it, then click again or press **Space** to pause or resume. New panes start muted.
+- **The whole window** — Press **Shift + Space** to pause or resume all panes. Use the bottom speaker icon to mute or unmute them together.
+- **Another display** — Press **⌘N** for a separate window, or right-click a playing video and choose **复制到新窗口** to open a copy.
+
+If automatic fullscreen layout crops a video, choose **视频 → 画面尺寸 → 适应窗口** to see the entire frame.
 
 ## Run from source
 
